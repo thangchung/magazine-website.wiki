@@ -1,4 +1,6 @@
 ### Considering tools and technics
+* [Building microservices](https://returnsmart.blogspot.com/2015/07/building-microservices-in-net-ian.html) - [Building microservices in .Net](https://github.com/iancooper/Microservices-Tutorial) - Ian Cooper's conference.
+* [microservice-template](https://github.com/ThirdWaveTech/microservice-template) - How can we build the microservices by using [crux](https://github.com/scardetto/Crux)(A Framework for kickstarting .NET apps using Domain Driven Design).
 * [damienbod blog](https://damienbod.com/aspnetcore/) - There is a lot of ideas to implement some of features that need for this project (IdentityServer4, Resources...)
 * [IdentityServer4 with google authentication guide](http://koscielniak.me/post/2016/05/google-identity-provider-with-identityserver4/)
 * [IdentityServer4.EntityFramework](https://github.com/TrabacchinLuigi/IdentityServer4.EntityFramework) - we need this one for persistence data into database, not only on memory. 
