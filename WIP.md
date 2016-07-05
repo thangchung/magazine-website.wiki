@@ -1,4 +1,5 @@
 ### Considering tools and technics
+* [Best presentation about MSN using .NET technic](http://www.slideshare.net/JavierGarcaMagna/net-microservices-with-event-sourcing-cqrs-docker-and-windows-server-2016-best-practices-with-microservices-or-just-services)
 * [Building microservices](https://returnsmart.blogspot.com/2015/07/building-microservices-in-net-ian.html) - [Building microservices in .Net](https://github.com/iancooper/Microservices-Tutorial) - Ian Cooper's conference.
 * [microservice-template](https://github.com/ThirdWaveTech/microservice-template) - How can we build the microservices by using [crux](https://github.com/scardetto/Crux)(A Framework for kickstarting .NET apps using Domain Driven Design).
 * [damienbod blog](https://damienbod.com/aspnetcore/) - There is a lot of ideas to implement some of features that need for this project (IdentityServer4, Resources...)
