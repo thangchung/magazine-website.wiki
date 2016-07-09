@@ -1,4 +1,5 @@
 ### Considering tools and technics
+* [Build microservices](https://dzone.com/storage/assets/2542975-dzonerefcardz-microservicesinjava.pdf) - All technics that need for building microservices - Java technologies.
 * [Best presentation about MSN using .NET technic](http://www.slideshare.net/JavierGarcaMagna/net-microservices-with-event-sourcing-cqrs-docker-and-windows-server-2016-best-practices-with-microservices-or-just-services)
 * [Building microservices](https://returnsmart.blogspot.com/2015/07/building-microservices-in-net-ian.html) - [Building microservices in .Net](https://github.com/iancooper/Microservices-Tutorial) - Ian Cooper's conference.
 * [microservice-template](https://github.com/ThirdWaveTech/microservice-template) - How can we build the microservices by using [crux](https://github.com/scardetto/Crux)(A Framework for kickstarting .NET apps using Domain Driven Design).
