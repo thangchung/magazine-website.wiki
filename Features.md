@@ -7,3 +7,6 @@
 * Category management page (CRUD)
 * Magazine Item management page (CRUD)
 
+### Sample site
+* [https://sg.zinio.com](https://sg.zinio.com/www/user/library/?access=read&sort=date#/)
+
