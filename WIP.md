@@ -14,3 +14,6 @@
 * [CQRSlite](https://github.com/gautema/CQRSlite) & [Simple CQRS example](https://github.com/gregoryyoung/m-r)
 * [CQRS](https://github.com/Chinchilla-Software-Com/CQRS) - The CQRS template.
 * [Hydrid languages and infrastrutures](https://github.com/paulopez78/quiz) 
+
+### Utils Service
+* [Export PDF](https://coderwall.com/p/5vmo1g/use-phantomjs-to-create-pdfs-from-html) - using phantomjs
