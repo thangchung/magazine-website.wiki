@@ -17,3 +17,4 @@
 
 ### Utils Service
 * [Export PDF](https://coderwall.com/p/5vmo1g/use-phantomjs-to-create-pdfs-from-html) - using phantomjs
+* [Cache with Rx Extensions](https://asizikov.github.io/2015/07/26/rx-api-with-cache-one/)
