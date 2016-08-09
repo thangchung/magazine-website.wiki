@@ -7,6 +7,9 @@
 * Category management page (CRUD)
 * Magazine Item management page (CRUD)
 
+### Security requirements
+* [requirements-multi-tenant-claim-based](http://www.spaprogrammer.com/2016/04/requirements-multi-tenant-claim-based.html)
+
 ### Sample site
 * [https://sg.zinio.com](https://sg.zinio.com/www/user/library/?access=read&sort=date#/)
 
