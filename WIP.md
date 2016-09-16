@@ -12,6 +12,7 @@
 * [Enable SSL for a net project](https://dotnetcodr.com/2015/09/18/how-to-enable-ssl-for-a-net-project-in-visual-studio/) 
 * [ES-and-DDD workshop](https://github.com/gnschenker/ES-and-DDD) - [DDD, CQRS approach](https://lostechies.com/gabrielschenker/2015/04/25/cqrs-workshop-retrospective/).
 * [A very deep articles about CQRS](http://www.codeproject.com/Articles/991648/CQRS-A-Cross-Examination-Of-How-It-Works)
+* [**microcafe**](https://github.com/rbanks54/microcafe) - **Sample code to show microservices using .NET, in the context of a cafe.**
 * [CQRSlite](https://github.com/gautema/CQRSlite) & [Simple CQRS example](https://github.com/gregoryyoung/m-r)
 * [CQRS](https://github.com/Chinchilla-Software-Com/CQRS) - The CQRS template.
 * [Hydrid languages and infrastrutures](https://github.com/paulopez78/quiz) 
