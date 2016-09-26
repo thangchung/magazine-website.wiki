@@ -17,6 +17,9 @@
 * [CQRS](https://github.com/Chinchilla-Software-Com/CQRS) - The CQRS template.
 * [Hydrid languages and infrastrutures](https://github.com/paulopez78/quiz) 
 
+### Front-end
+* [Order-Manager-Prototypes](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm) - Actually cool prototype using Elm.
+
 ### Utils Service
 * [ag-grid](https://github.com/ceolter/ag-grid) - The grid that supports Angular & React.
 * [Export PDF using iTextSharp and Razor](http://www.danylkoweb.com/Blog/creating-dynamic-pdfs-in-aspnet-mvc-using-itextsharp-EV)
